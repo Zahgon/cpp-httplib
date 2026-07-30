@@ -81,3 +81,5 @@ ipch
 .*
 !/.gitattributes
 !/.github
+
+compile_commands.json

@@ -2,16 +2,7 @@
 
 class CustomLogger : public crow::ILogHandler {
 public:
-  void log(const std::string &, crow::LogLevel) {}
+  void log(const std::string &, crow::LogLevel) { __builtin_trap() /* STUB: not implemented */; }
 };
 
-int main() {
-  CustomLogger logger;
-  crow::logger::setHandler(&logger);
-
-  crow::SimpleApp app;
-
-  CROW_ROUTE(app, "/")([]() { return "Hello world!"; });
-
-  app.port(8080).multithreaded().run();
-}
+int main() { __builtin_trap() /* STUB: not implemented */; }
